@@ -1,0 +1,22 @@
+# Dependencies & builds
+node_modules/
+dist/
+coverage/
+
+# Secrets — never commit real env files
+.env
+.env.*
+!.env.example
+!.env.docker.example
+
+# Runtime data
+Web/backend/uploads/
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vercel

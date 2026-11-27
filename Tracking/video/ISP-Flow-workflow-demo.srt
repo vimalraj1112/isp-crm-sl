@@ -1,0 +1,155 @@
+1
+00:00:00,200 --> 00:00:23,109
+Welcome to ISP-Flow. We follow one client order end to end: onboarding, team set-up, order, feasibility, quote, PO, delivery, go-live, first bill, payment and the next monthly cycle.
+
+2
+00:00:23,609 --> 00:00:41,108
+The people and their logins: each works in a separate window (1–7). Every new user gets a temporary password and sets their own at first sign-in (here: Demo@2026).
+
+3
+00:00:41,608 --> 00:00:55,195
+Window one is the Platform Admin, the team that runs I S P Flow for many I S P companies. The first sign in uses the password set at installation, and the system immediately asks for a new one.
+
+4
+00:00:55,695 --> 00:01:10,511
+The Platform Admin onboards a new company: Udhith Tech Solutions, with its short code, G S T number and state, and the name and email of the company's own admin. One click creates the company and its admin login.
+
+5
+00:01:11,011 --> 00:01:23,506
+The system shows a temporary password for the company admin. The Platform Admin passes it on. It works only once: the company admin must replace it at the first sign in.
+
+6
+00:01:24,006 --> 00:01:35,979
+Window two: Jay, the company admin of Udhith Tech Solutions, signs in with that temporary password and sets his own. The dashboard opens with a getting started checklist.
+
+7
+00:01:36,479 --> 00:01:55,727
+First, company settings: the G S T number and address printed on every invoice, the invoice prefix, and the monthly salary and loan E M I. Those two drive the automatic split of every payment received, so the company always covers the I S P, the loan and salaries first.
+
+8
+00:01:56,227 --> 00:02:12,787
+Next, the client. RailTel orders internet links for its stations. Recorded once with GSTIN, credit days and monthly billing; every order, bill and payment links back to it.
+
+9
+00:02:13,287 --> 00:02:24,577
+Then the ISPs the company buys links from — Reliance Jio and Bharti Airtel — with address and payment terms. These are the companies Udhith pays.
+
+10
+00:02:25,077 --> 00:02:56,397
+Now the team. Jay creates one login per person and picks the role, which decides what each person can see and do: Priya, commercial manager, prices and quotes. Muthu, field engineer, surveys and delivers sites. Ravi, operations, records client purchase orders. Anita, billing. And Kiran, finance.
+
+11
+00:02:56,897 --> 00:03:03,569
+Here is the team with their roles and logins. Each person will now sign in from their own window.
+
+12
+00:03:04,069 --> 00:03:15,938
+Window three: Priya, the commercial manager, signs in and sets her password. She sees feasibility, quotes and budgets, the money side of each site.
+
+13
+00:03:16,438 --> 00:03:29,652
+Window four: Muthu, the field engineer. His menu has no prices, quotes or bills, only the work he takes forward: orders, surveys and delivery of his own sites.
+
+14
+00:03:30,152 --> 00:03:40,791
+Window five: Ravi from operations. He assigns engineers, records client purchase orders and watches delivery on every site.
+
+15
+00:03:41,291 --> 00:03:52,852
+Window six: Anita in billing. She prints G S T invoices, records when a bill reaches the client, and follows up payments.
+
+16
+00:03:53,352 --> 00:04:05,552
+Window seven: Kiran, the finance head. He records payments received and pays the I S Ps, the loan and salaries from the automatic split.
+
+17
+00:04:06,052 --> 00:04:17,900
+All seven windows are now signed in at the same time, each person seeing only their part. Whatever one person does appears on the others' screens straight away, without a refresh.
+
+18
+00:04:18,400 --> 00:04:45,475
+RailTel sends an order on WhatsApp for a 100 Mbps fibre link at Yesvantpur station. Muthu logs it: client, site, bandwidth, medium, address, RailTel’s site ID and order reference. He owns the site until it goes live.
+
+19
+00:04:45,975 --> 00:05:06,367
+Muthu surveys the ISPs: Jio feasible at 420 m, ₹10,000 one-time + ₹8,000/month; Airtel ₹12,000 + ₹9,000. He saves the survey — he never sees the client price.
+
+20
+00:05:06,867 --> 00:05:24,434
+In window 3 the survey is already on Priya’s screen. She picks Jio and sets the client price — ₹20,000 one-time and ₹15,000/month — then marks feasibility complete, which creates the quote.
+
+21
+00:05:24,934 --> 00:05:48,621
+The quote compares the I S P options with the margin on each. Priya sends it to Rail Tel, and when Rail Tel accepts, she confirms the bid win. The system fixes the contract value and splits it into budget A for the I S P, B as the company's own share, and C for site work. The site is created for delivery, still owned by Muthu.
+
+22
+00:05:49,121 --> 00:06:11,358
+RailTel issues its PO. Ravi records the PO number and date and uploads the copy — without a PO, delivery cannot start. (For this demo the PO, work and go-live are dated in September, so the next monthly cycle can be shown today.)
+
+23
+00:06:11,858 --> 00:06:23,851
+Muthu starts the work with Jio: work order number and start date (15 September). The 30-day delivery SLA starts counting.
+
+24
+00:06:24,351 --> 00:06:41,089
+The station needs RailTel’s approval for rack space: Muthu marks the site “pending with RailTel”. While pending, it cannot go live and the dashboard shows who it waits on. Approved → resolved.
+
+25
+00:06:41,589 --> 00:06:56,809
+The link is up. Muthu enters the live date (25 September), Jio’s circuit ID, WAN IP and who signed the acceptance test. Marking it live starts billing automatically.
+
+26
+00:06:57,309 --> 00:07:10,731
+In window 6 the first bill is already waiting for Anita: one invoice with the one-time charge and the first month together — ₹20,000 + ₹15,000 + GST.
+
+27
+00:07:11,231 --> 00:07:26,220
+The printed GST invoice: both GSTINs, the service by medium and bandwidth, RailTel’s site ID and PO, total ₹41,300 in words.
+
+28
+00:07:26,720 --> 00:07:41,326
+Anita records how the bill reached RailTel (physical, stamped, 27 September). The due date follows RailTel’s 30 days of credit; an overdue bill would show on the dashboard.
+
+29
+00:07:41,826 --> 00:07:58,943
+RailTel pays. Kiran records the payment with its UTR (20 October). It is split at once: first what is owed to Jio for this site, then the loan EMI, then the salary reserve.
+
+30
+00:07:59,443 --> 00:08:11,086
+Payments shows what each site owes its ISP and how much is funded. Kiran pays Jio ₹18,000 (installation + first month).
+
+31
+00:08:11,586 --> 00:08:20,415
+A month later: cycle 2 started on 25 October. The monthly routine.
+
+32
+00:08:20,915 --> 00:08:36,746
+The next bill of every live site is created automatically; Anita can also run it now. Cycle 2: one month, ₹15,000 + GST, no one-time charge.
+
+33
+00:08:37,246 --> 00:08:42,115
+She submits it to Rail Tel by email on 26 October.
+
+34
+00:08:42,615 --> 00:08:52,496
+Kiran records RailTel’s payment for month 2; again the split covers Jio’s ₹8,000 first.
+
+35
+00:08:52,996 --> 00:09:16,478
+Jio sends its own bill for month 1. Kiran opens Jio (its sites, surveys, faults, what is owed) and records the bill: ₹18,000 for 25 September–24 October. It is checked against what Udhith expected to pay — it matches.
+
+36
+00:09:16,978 --> 00:09:35,892
+Back to Jay. Live Sites shows every running link in one place: the client, the I S P, circuit, contract end, the monthly price, the I S P cost and the margin, the next bill date and anything outstanding. It can be filtered and exported to Excel.
+
+37
+00:09:36,392 --> 00:09:59,718
+Opening the site shows the full record, and Site 360 shows the whole chain on one screen: order, survey, quote, P O, delivery, every bill and payment, and a timeline of who did what and when. From here the team can also log a link fault, change the bandwidth or price, renew the contract, or disconnect the link.
+
+38
+00:10:00,218 --> 00:10:10,310
+The dashboard brings it together: the pipeline at every stage, money billed and collected, and a needs attention list, so nothing waits unnoticed.
+
+39
+00:10:10,810 --> 00:10:23,482
+The complete cycle in ISP-Flow — onboarding to a live link and its monthly billing, every person in their own window on the same live data. Thank you for watching.
